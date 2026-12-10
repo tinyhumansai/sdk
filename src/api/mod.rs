@@ -19,6 +19,7 @@ pub mod payments;
 pub mod redirect;
 pub mod referral;
 pub mod rewards;
+pub mod router;
 pub mod teams;
 pub mod types;
 pub mod webhooks;

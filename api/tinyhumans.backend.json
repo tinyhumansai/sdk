@@ -8,9 +8,9 @@
     "url": "https://api.tinyhumans.ai/swagger.json",
     "title": "TinyHumans API",
     "version": "1.0.0",
-    "pathCount": 224,
-    "totalOperationCount": 244,
-    "operationCount": 256,
+    "pathCount": 284,
+    "totalOperationCount": 316,
+    "operationCount": 257,
     "supplementalOperationCount": 13,
     "excludedAdminOperationCount": 52,
     "excludedWebhookOperationCount": 13,
@@ -475,6 +475,18 @@
       ]
     },
     {
+      "name": "router",
+      "basePath": "/router",
+      "auth": "bearer",
+      "operationCount": 1,
+      "tags": [
+        "Router"
+      ],
+      "routes": [
+        "POST /router/v1/route"
+      ]
+    },
+    {
       "name": "spendCaps",
       "basePath": "/spend-caps",
       "auth": "bearer",
@@ -493,7 +505,6 @@
       "auth": "bearer",
       "operationCount": 17,
       "tags": [
-        "OpenHuman parity",
         "Teams"
       ],
       "routes": [
@@ -565,7 +576,7 @@
       "auth": "bearer",
       "operationCount": 6,
       "tags": [
-        "OpenHuman parity"
+        "Webhooks"
       ],
       "routes": [
         "DELETE /webhooks/core/{id}",

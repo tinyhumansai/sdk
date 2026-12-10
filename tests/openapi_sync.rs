@@ -215,7 +215,9 @@ fn generated_rust_routes_match_the_public_manifest() {
     // from the backend: the three Apify run routes, `POST
     // /agent-integrations/twilio/call`, the five `/agent-integrations/recall-calendar/*`
     // routes, and `POST /mascots/join-meeting` + `GET /mascots/meetings`.
-    assert_eq!(manifest["source"]["operationCount"], 256);
+    // 256 -> 257: `POST /router/v1/route`, tool routing for integrators: one
+    // task and its tools in, one tool call or a handoff to the caller's agent out.
+    assert_eq!(manifest["source"]["operationCount"], 257);
     // 14 -> 13: `GET /orchestration/v1/steering` left with that family.
     assert_eq!(manifest["source"]["supplementalOperationCount"], 13);
     // 37 -> 39: the two service-token operations on
@@ -279,7 +281,8 @@ fn generated_rust_routes_match_the_public_manifest() {
     // 266 -> 267: the thread usage read — see `operationCount` above.
     // 267 -> 256: the Twilio, Apify and meeting-bot routes left with those
     // integrations — see `operationCount` above.
-    assert_eq!(rust_routes.len(), 256);
+    // 256 -> 257: `POST /router/v1/route` — see `operationCount` above.
+    assert_eq!(rust_routes.len(), 257);
     assert_eq!(rust_routes, manifest_routes);
     assert!(rust_routes
         .iter()

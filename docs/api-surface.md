@@ -46,6 +46,7 @@ namespace.
 | `invite` | `/invite` | mixed | invite status, redemption, and owned codes |
 | `referral` | `/referral` | bearer | referral stats and claim |
 | `rewards` | `/rewards` | bearer | reward snapshot and Discord unlink |
+| `router` | `/router` | bearer | route one task to one of the caller's tools with filled arguments, or hand it back to the caller's agent (API key with the `router` scope; billed per delivered route) |
 | `redirect` | `/r` | none | resolve short redirect codes |
 | `webhooks` | `/webhooks` | bearer | webhook tunnel CRUD and bandwidth budget |
 

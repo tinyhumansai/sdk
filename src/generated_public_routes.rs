@@ -223,6 +223,7 @@ pub const PUBLIC_ROUTES: &[(&str, &str)] = &[
     ("POST", "/rewards/claim"),
     ("DELETE", "/rewards/discord"),
     ("GET", "/rewards/me"),
+    ("POST", "/router/v1/route"),
     ("GET", "/spend-caps"),
     ("PUT", "/spend-caps"),
     ("GET", "/teams"),
