@@ -8,8 +8,8 @@
     "url": "https://api.tinyhumans.ai/swagger.json",
     "title": "TinyHumans API",
     "version": "1.0.0",
-    "pathCount": 284,
-    "totalOperationCount": 316,
+    "pathCount": 225,
+    "totalOperationCount": 245,
     "operationCount": 257,
     "supplementalOperationCount": 13,
     "excludedAdminOperationCount": 52,
@@ -505,6 +505,7 @@
       "auth": "bearer",
       "operationCount": 17,
       "tags": [
+        "OpenHuman parity",
         "Teams"
       ],
       "routes": [
@@ -576,7 +577,7 @@
       "auth": "bearer",
       "operationCount": 6,
       "tags": [
-        "Webhooks"
+        "OpenHuman parity"
       ],
       "routes": [
         "DELETE /webhooks/core/{id}",
