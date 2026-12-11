@@ -217,6 +217,9 @@ impl TinyHumansClient {
     pub fn rewards(&self) -> api::rewards::RewardsApi<'_> {
         api::rewards::RewardsApi::new(&self.http)
     }
+    pub fn router(&self) -> api::router::RouterApi<'_> {
+        api::router::RouterApi::new(&self.http)
+    }
     pub fn teams(&self) -> api::teams::TeamsApi<'_> {
         api::teams::TeamsApi::new(&self.http)
     }

@@ -8,9 +8,9 @@
     "url": "https://api.tinyhumans.ai/swagger.json",
     "title": "TinyHumans API",
     "version": "1.0.0",
-    "pathCount": 224,
-    "totalOperationCount": 244,
-    "operationCount": 256,
+    "pathCount": 225,
+    "totalOperationCount": 245,
+    "operationCount": 257,
     "supplementalOperationCount": 13,
     "excludedAdminOperationCount": 52,
     "excludedWebhookOperationCount": 13,
@@ -472,6 +472,18 @@
         "DELETE /rewards/discord",
         "GET /rewards/me",
         "POST /rewards/claim"
+      ]
+    },
+    {
+      "name": "router",
+      "basePath": "/router",
+      "auth": "bearer",
+      "operationCount": 1,
+      "tags": [
+        "Router"
+      ],
+      "routes": [
+        "POST /router/v1/route"
       ]
     },
     {
