@@ -217,7 +217,9 @@ fn generated_rust_routes_match_the_public_manifest() {
     // routes, and `POST /mascots/join-meeting` + `GET /mascots/meetings`.
     // 256 -> 257: `POST /router/v1/route`, tool routing for integrators: one
     // task and its tools in, one tool call or a handoff to the caller's agent out.
-    assert_eq!(manifest["source"]["operationCount"], 257);
+    // 257 -> 263: the six `/router/v2` smart-router operations (create, get and
+    // delete a session, list and add its tools, route a task against it).
+    assert_eq!(manifest["source"]["operationCount"], 263);
     // 14 -> 13: `GET /orchestration/v1/steering` left with that family.
     assert_eq!(manifest["source"]["supplementalOperationCount"], 13);
     // 37 -> 39: the two service-token operations on
@@ -282,7 +284,8 @@ fn generated_rust_routes_match_the_public_manifest() {
     // 267 -> 256: the Twilio, Apify and meeting-bot routes left with those
     // integrations — see `operationCount` above.
     // 256 -> 257: `POST /router/v1/route` — see `operationCount` above.
-    assert_eq!(rust_routes.len(), 257);
+    // 257 -> 263: the six `/router/v2` operations — see `operationCount` above.
+    assert_eq!(rust_routes.len(), 263);
     assert_eq!(rust_routes, manifest_routes);
     assert!(rust_routes
         .iter()
