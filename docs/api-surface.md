@@ -46,7 +46,7 @@ namespace.
 | `invite` | `/invite` | mixed | invite status, redemption, and owned codes |
 | `referral` | `/referral` | bearer | referral stats and claim |
 | `rewards` | `/rewards` | bearer | reward snapshot and Discord unlink |
-| `router` | `/router` | bearer | route one task to one of the caller's tools with filled arguments, or hand it back to the caller's agent (API key with the `router` scope; billed per delivered route) |
+| `router` | `/router` | bearer | route one task to one of the caller's tools with filled arguments, or hand it back to the caller's agent (API key with the `router` scope; billed per delivered route). `/router/v2`: smart-router sessions of the caller's tools (`create_session`, `get_session`, `session_tools`, `add_tools`, `delete_session`) and `route_session` per task, billed at model cost shown in `usage.cost_usd` |
 | `redirect` | `/r` | none | resolve short redirect codes |
 | `webhooks` | `/webhooks` | bearer | webhook tunnel CRUD and bandwidth budget |
 
